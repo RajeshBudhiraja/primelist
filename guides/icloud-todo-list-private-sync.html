@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Private To-Do List That Syncs With Your Own iCloud</title>
+<meta name="description" content="Sync your to-do list between iPhone and iPad without creating an account. How PrimeList uses your personal iCloud so the developer can never see your tasks.">
+<link rel="canonical" href="https://rajeshbudhiraja.github.io/primelist/guides/icloud-todo-list-private-sync.html">
+<link rel="icon" type="image/png" href="../assets/app-icon-180.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "A Private To-Do List That Syncs With Your Own iCloud",
+  "description": "How private iCloud sync works, why it beats vendor servers for personal task data, and how PrimeList implements it with no account.",
+  "author": { "@type": "Person", "name": "Rajesh Budhiraja" },
+  "publisher": { "@type": "Organization", "name": "PrimeList" },
+  "mainEntityOfPage": "https://rajeshbudhiraja.github.io/primelist/guides/icloud-todo-list-private-sync.html"
+}
+</script>
+</head>
+<body>
+
+<div class="wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="../index.html"><img src="../assets/app-icon-180.png" alt="PrimeList app icon" width="40" height="40">PrimeList</a>
+    <div class="links">
+      <a href="../index.html#guides">Guides</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a class="btn-small" href="https://apps.apple.com/in/app/primelist/id6787484927">Download</a>
+    </div>
+  </nav>
+</div>
+
+<article class="article">
+  <header>
+    <p class="breadcrumb"><a href="../index.html">PrimeList</a> / <a href="../index.html#guides">Guides</a> / Privacy</p>
+    <h1>A private to-do list that syncs with your own iCloud</h1>
+    <p class="lede">"Sync" usually means "we keep a copy." There's a better architecture: your devices talking to each other through storage you already own.</p>
+  </header>
+
+  <h2>Two ways a task app can sync</h2>
+  <p><strong>The vendor-server model</strong> (most apps): your tasks upload to the company's backend, tied to your account. It enables their web app and their analytics — and it means your plans, deadlines, health goals and money worries sit in a startup's database, subject to their security, their retention policy, and their acquisition or shutdown.</p>
+  <p><strong>The personal-cloud model</strong>: the app writes to <em>your</em> iCloud container. Apple's infrastructure carries the data between your iPhone and iPad; the developer operates no server and holds no copy. Structurally — not just contractually — they cannot read your list.</p>
+
+  <h2>Why the personal-cloud model wins for tasks</h2>
+  <ul>
+    <li><strong>No new attack surface.</strong> Your task data is exactly as secure as your Apple ID — which you already protect with your life — instead of your Apple ID <em>plus</em> some vendor's password database.</li>
+    <li><strong>No account, no email, no funnel.</strong> Sync identity is your device's iCloud sign-in. There is nothing to register and nothing to be marketed to.</li>
+    <li><strong>App-death insurance.</strong> If the developer disappeared tomorrow, the app on your device keeps working and your data stays yours — there's no server to switch off.</li>
+    <li><strong>Offline is the default, not a mode.</strong> Data lives on-device; iCloud is a courier, not a landlord.</li>
+  </ul>
+
+  <div class="app-box">
+    <span class="tag">Do it in PrimeList</span>
+    <h2>Set up private sync in zero steps</h2>
+    <ol>
+      <li><strong>Install PrimeList on your iPhone.</strong> No sign-up screen exists. Start adding tasks immediately.</li>
+      <li><strong>Install it on your iPad.</strong> Signed into the same iCloud? Your ordered list, categories, time blocks, subtasks, attachments and postponement history appear — that's the entire setup.</li>
+      <li><strong>Verify the claim yourself.</strong> Check the App Store privacy label and the <a href="https://www.freeprivacypolicy.com/live/c6b3b553-b590-4632-a2f3-1ae51cf6367a" rel="noopener">privacy policy</a>: no PrimeList servers, no account system, no data sale. In the developer's words — "we never see it, and we never sell it; there's nothing to sell."</li>
+      <li><strong>Everything else stays private too.</strong> The honest ledger's slip data — arguably the most personal productivity data there is — never leaves your devices either.</li>
+    </ol>
+    <img class="inline-shot" src="../assets/screenshot-5-detail.png" loading="lazy" alt="PrimeList task with attachments and history synced privately through the user's own iCloud" width="600" height="1298">
+    <p>New to the no-account idea? Start with <a href="to-do-list-app-no-account.html">the to-do list app with no account and no sign-up</a>.</p>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn-store" href="https://apps.apple.com/in/app/primelist/id6787484927" rel="noopener">Download PrimeList Free</a>
+    <a class="btn-ghost" href="../index.html#guides">More guides →</a>
+  </div>
+  <p class="trust-line">Free on the App Store · No account required · iPhone &amp; iPad</p>
+</article>
+
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrimeList: Priority List &amp; Daily Task Planner for iPhone</title>
+<meta name="description" content="PrimeList is the daily task planner for iPhone where list order is the priority. Time blocking, honest postponement tracking, no account. Download free.">
+<!-- Hosted at GitHub Pages. If you move to a custom domain later, swap rajeshbudhiraja.github.io/primelist everywhere (index, guides, sitemap, robots). -->
+<link rel="canonical" href="https://rajeshbudhiraja.github.io/primelist/">
+<link rel="icon" type="image/png" href="assets/app-icon-180.png">
+<link rel="apple-touch-icon" href="assets/app-icon-180.png">
+<link rel="stylesheet" href="styles.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PrimeList">
+<meta property="og:title" content="PrimeList — Your day, in order.">
+<meta property="og:description" content="The priority list app for iPhone: drag to rank, block the time, and see the truth about what keeps slipping. Free on the App Store.">
+<meta property="og:url" content="https://rajeshbudhiraja.github.io/primelist/">
+<meta property="og:image" content="https://rajeshbudhiraja.github.io/primelist/assets/screenshot-1-home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PrimeList — Your day, in order.">
+<meta name="twitter:description" content="The priority list app for iPhone: drag to rank, block the time, and see the truth about what keeps slipping.">
+<meta name="twitter:image" content="https://rajeshbudhiraja.github.io/primelist/assets/screenshot-1-home.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PrimeList",
+  "alternateName": "PriorityList",
+  "operatingSystem": "iOS 26.0 or later",
+  "applicationCategory": "ProductivityApplication",
+  "description": "PrimeList (PriorityList) is a daily task planner and priority list app for iPhone and iPad. The order of your list is the priority: drag a task to the top and it becomes your number one. Time-block tasks on a built-in day calendar with a Live Activity countdown, and see an honest ledger of every postponement. No account, no sign-up — data syncs through your own iCloud.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "author": { "@type": "Person", "name": "Rajesh Budhiraja" },
+  "installUrl": "https://apps.apple.com/in/app/primelist/id6787484927",
+  "url": "https://rajeshbudhiraja.github.io/primelist/",
+  "image": "https://rajeshbudhiraja.github.io/primelist/assets/app-icon-512.png",
+  "screenshot": [
+    "https://rajeshbudhiraja.github.io/primelist/assets/screenshot-1-home.png",
+    "https://rajeshbudhiraja.github.io/primelist/assets/screenshot-2-categories.png",
+    "https://rajeshbudhiraja.github.io/primelist/assets/screenshot-3-calendar.png",
+    "https://rajeshbudhiraja.github.io/primelist/assets/screenshot-4-insights.png",
+    "https://rajeshbudhiraja.github.io/primelist/assets/screenshot-5-detail.png"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How do I prioritize tasks when everything feels important?", "acceptedAnswer": {"@type": "Answer", "text": "Stop labelling and start ranking. Research-backed methods like the Most Important Task (MIT) approach say to pick a single number one before the day's noise starts. PrimeList is built on exactly this: there are no P1/P2/P3 flags — the order of your list IS the priority, and dragging a task to the top is the decision."}},
+    {"@type": "Question", "name": "Why do I keep postponing the same tasks on my to-do list?", "acceptedAnswer": {"@type": "Answer", "text": "Procrastination is usually mood regulation — you defer tasks that feel uncomfortable, and most apps hide the evidence. PrimeList counts and dates every postponement in an honest ledger, shows which category slips most, and after three slips asks whether the task is still worth keeping."}},
+    {"@type": "Question", "name": "How do I plan my day the night before?", "acceptedAnswer": {"@type": "Answer", "text": "Decide tomorrow's priorities before tomorrow's noise starts. PrimeList sends a 9 PM plan-tomorrow nudge with a 6 AM fallback, and its day rollover keeps your list honest while you sleep."}},
+    {"@type": "Question", "name": "Does PrimeList support time blocking on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Give any task a time block and it appears as a slab on the built-in day calendar. When the block starts, a Live Activity countdown runs on your Lock Screen and Dynamic Island — no separate timers."}},
+    {"@type": "Question", "name": "Is there a to-do list app that works without an account or sign-up?", "acceptedAnswer": {"@type": "Answer", "text": "PrimeList requires no account and no sign-up. There are no third-party servers: your data lives on your device and syncs through your own iCloud."}},
+    {"@type": "Question", "name": "Is there a simpler alternative to the Eisenhower Matrix?", "acceptedAnswer": {"@type": "Answer", "text": "The matrix sorts tasks into four boxes but still doesn't tell you what to do first. A single ordered list does. In PrimeList, ranking replaces quadrant-sorting: one list, one clear number one."}},
+    {"@type": "Question", "name": "How do I focus on one task at a time?", "acceptedAnswer": {"@type": "Answer", "text": "Give the task a rank, not a label. PrimeList always shows one unmistakable number one at the top of your day, so 'what should I be doing right now?' has exactly one answer."}},
+    {"@type": "Question", "name": "How do I stop overcommitting my daily to-do list?", "acceptedAnswer": {"@type": "Answer", "text": "Start the day with a contract, not a wish list. In PrimeList you pick the life categories you'll actually cater to today — Work, Health, a side project — and the day is built from that deliberate choice, with a contract score at the end."}},
+    {"@type": "Question", "name": "Why doesn't PrimeList have repeating tasks?", "acceptedAnswer": {"@type": "Answer", "text": "Deliberately. Auto-generated tasks are commitments nobody actually made — they clutter lists and create fake 'slips'. In PrimeList every task exists because you typed it, so every postponement is a real signal."}},
+    {"@type": "Question", "name": "Is my to-do list private? Where is my data stored?", "acceptedAnswer": {"@type": "Answer", "text": "PrimeList has no servers of its own. Your tasks live on your device and sync through your personal iCloud. The developer never sees your data and there is nothing to sell."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="index.html">
+      <img src="assets/app-icon-180.png" alt="PrimeList app icon — numbered priority list" width="40" height="40">
+      PrimeList
+    </a>
+    <div class="links">
+      <a href="#screenshots">Screenshots</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#guides">Guides</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn-small" href="https://apps.apple.com/in/app/primelist/id6787484927">Download</a>
+    </div>
+  </nav>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="wrap hero">
+  <div>
+    <img class="hero-icon" src="assets/app-icon-512.png" alt="PrimeList — priority list and daily task planner app icon" width="88" height="88">
+    <span class="eyebrow">Your day, in order.</span>
+    <h1>The priority list app that makes you <span>choose what matters</span>.</h1>
+    <p class="sub">PrimeList is a daily task planner for iPhone with no P1/P2/P3 labels — the order of your list <em>is</em> the priority. Drag your top task to the top, block the time, and get an honest ledger of everything that keeps slipping.</p>
+    <div class="cta-row">
+      <a class="btn-store" href="https://apps.apple.com/in/app/primelist/id6787484927" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.94-.19 1.84-.86 3.06-.77 1.46.12 2.53.68 3.24 1.72-2.99 1.8-2.51 5.75.36 6.94-.61 1.6-1.4 3.17-2.74 4.28ZM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25Z"/></svg>
+        Download on the App&nbsp;Store
+      </a>
+      <a class="btn-ghost" href="#how-it-works">See how it works ↓</a>
+    </div>
+    <div class="chips" aria-hidden="true">
+      <span class="chip work">1. Work</span>
+      <span class="chip health">2. Health</span>
+      <span class="chip side">3. Side Project</span>
+    </div>
+    <p class="trust-line">Free for iPhone &amp; iPad · No account, no sign-up · No ads, ever · Built by an independent developer</p>
+  </div>
+  <img class="hero-shot" src="assets/screenshot-1-home.png" alt="PrimeList home screen — ordered daily priority list with Work, Health and Side Project categories and time-blocked tasks" width="600" height="1298">
+</header>
+
+<!-- ============ DOWNLOAD ============ -->
+<section id="download" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Download</span>
+      <h2>Free on the App Store</h2>
+      <p>PrimeList is free and fully functional with up to five life categories. Priority Pro unlocks unlimited categories — monthly, yearly, or a one-time lifetime purchase. No ads, no dark patterns, and nothing to sign up for.</p>
+    </div>
+    <div class="cta-row">
+      <a class="btn-store" href="https://apps.apple.com/in/app/primelist/id6787484927" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.94-.19 1.84-.86 3.06-.77 1.46.12 2.53.68 3.24 1.72-2.99 1.8-2.51 5.75.36 6.94-.61 1.6-1.4 3.17-2.74 4.28ZM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25Z"/></svg>
+        Get PrimeList — Free
+      </a>
+      <span class="trust-line" style="margin-top:0">Requires iOS 26 · 9.4 MB · iPhone &amp; iPad</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCREENSHOTS ============ -->
+<section id="screenshots">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Screenshots</span>
+      <h2>One list. One number one.</h2>
+      <p>Straight from the App Store listing — this is the app you'll actually use.</p>
+    </div>
+    <div class="shots">
+      <figure class="shot">
+        <img src="assets/screenshot-1-home.png" loading="lazy" alt="Daily priority list on iPhone — tasks ranked in order with category chips and time blocks" width="600" height="1298">
+        <figcaption>Your day, ranked — order is the priority</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/screenshot-2-categories.png" loading="lazy" alt="Daily contract screen — choosing Work, Health and Side Project categories to plan the day" width="600" height="1298">
+        <figcaption>Start each day with a contract</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/screenshot-3-calendar.png" loading="lazy" alt="Time blocking on iPhone — day calendar with tasks as time-blocked slabs" width="600" height="1298">
+        <figcaption>Block the time on the day calendar</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/screenshot-4-insights.png" loading="lazy" alt="Honest ledger insights — postponement counts, slip trends and contract score" width="600" height="800">
+        <figcaption>The honest ledger — slips, trends, truth</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="assets/screenshot-5-detail.png" loading="lazy" alt="Task detail view — subtasks, photo and file attachments, notes and postponement history" width="600" height="1298">
+        <figcaption>Subtasks, attachments, full history</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how-it-works" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">How it works</span>
+      <h2>Four moves. One honest day.</h2>
+      <p>PrimeList isn't a place to collect tasks — it's a daily ritual for choosing, committing, and telling yourself the truth.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Sign the day's contract</h3>
+        <p>Pick the areas of your life you'll cater to today — Work, Health, your side project. PrimeList builds your day from that deliberate choice.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>Drag what matters to the top</h3>
+        <p>No priority flags or P1/P2/P3 dropdowns. The order of the list is the priority, and position one is your unmistakable next action.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Block the time, then own it</h3>
+        <p>Give a task a slab on the built-in day calendar. When the block starts, a Live Activity countdown runs on your Lock Screen and Dynamic Island.</p>
+      </div>
+      <div class="step">
+        <span class="num">4</span>
+        <h3>Face the honest ledger</h3>
+        <p>Every postponement is counted and dated. See slip trends, your contract score — and after three slips, decide: still important, or let it go?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GUIDES ============ -->
+<section id="guides">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Guides</span>
+      <h2>Get better at the actual problem</h2>
+      <p>Practical, no-fluff guides to prioritization, planning and follow-through — and exactly how to run each play in PrimeList.</p>
+    </div>
+    <div class="guide-grid">
+      <a class="guide-card" href="guides/how-to-prioritize-tasks.html">
+        <span class="tag">Prioritization</span>
+        <h3>How to prioritize tasks when everything feels important</h3>
+        <p>Why labels fail, why ranking works, and how to pick one true number one every morning.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/why-you-keep-postponing-tasks.html">
+        <span class="tag">Procrastination</span>
+        <h3>Why you keep postponing the same tasks — and how to stop</h3>
+        <p>The psychology of task slipping, and what changes when every postponement is counted.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/plan-your-day-the-night-before.html">
+        <span class="tag">Planning ritual</span>
+        <h3>How to plan your day the night before</h3>
+        <p>The 9 PM ritual that decides tomorrow's priorities before tomorrow's noise starts.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/time-blocking-on-iphone.html">
+        <span class="tag">Time blocking</span>
+        <h3>Time blocking on iPhone: from list to Lock Screen countdown</h3>
+        <p>Turn ranked tasks into calendar slabs with a Live Activity timer on the Dynamic Island.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/to-do-list-app-no-account.html">
+        <span class="tag">Privacy</span>
+        <h3>The to-do list app with no account and no sign-up</h3>
+        <p>Why your task list doesn't belong on someone else's server — and the app that never asks.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/eisenhower-matrix-alternative.html">
+        <span class="tag">Method</span>
+        <h3>A simpler alternative to the Eisenhower Matrix</h3>
+        <p>Four quadrants still don't tell you what to do first. One ordered list does.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/one-task-at-a-time.html">
+        <span class="tag">Focus</span>
+        <h3>How to focus on one task at a time</h3>
+        <p>The Most Important Task method, and an app where "what now?" has exactly one answer.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/stop-overcommitting-your-todo-list.html">
+        <span class="tag">Realistic planning</span>
+        <h3>How to stop overcommitting your to-do list</h3>
+        <p>Trade the infinite wish list for a daily contract you can actually sign — and score.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/why-recurring-tasks-fail.html">
+        <span class="tag">Contrarian</span>
+        <h3>Do recurring tasks actually work? Why PrimeList says no</h3>
+        <p>Auto-generated tasks are commitments nobody made. Here's what to do instead.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+      <a class="guide-card" href="guides/icloud-todo-list-private-sync.html">
+        <span class="tag">Privacy</span>
+        <h3>A private to-do list that syncs with your own iCloud</h3>
+        <p>Sync across iPhone and iPad without an account — your data never touches our servers.</p>
+        <span class="more">Read the guide →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions people actually search</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>How do I prioritize tasks when everything feels important?</summary>
+        <div class="answer"><p>Stop labelling and start ranking. Priority labels let everything be "high priority" at once; a ranked list forces one answer. In PrimeList, the order of your list <strong>is</strong> the priority — drag a task to position one and you've made the decision with your thumb. <a href="guides/how-to-prioritize-tasks.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Why do I keep postponing the same tasks on my to-do list?</summary>
+        <div class="answer"><p>Postponing is mood regulation — you defer what feels uncomfortable, and most apps quietly hide the evidence. PrimeList's honest ledger counts and dates every slip, shows which life category slips most, and after three postponements asks whether the task still deserves a place. <a href="guides/why-you-keep-postponing-tasks.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How do I plan my day the night before?</summary>
+        <div class="answer"><p>Decide priorities before the day's noise starts. PrimeList nudges you at 9 PM to plan tomorrow (with a 6 AM fallback if you missed it), and day rollover keeps your list honest overnight. <a href="guides/plan-your-day-the-night-before.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does PrimeList support time blocking on iPhone?</summary>
+        <div class="answer"><p>Yes — give any task a time block and it becomes a slab on the built-in day calendar. When the block starts, a Live Activity countdown runs on your Lock Screen and Dynamic Island, so the commitment follows you out of the app. <a href="guides/time-blocking-on-iphone.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Is there a to-do list app that works without an account or sign-up?</summary>
+        <div class="answer"><p>PrimeList never asks you to sign up. There's no account system and no third-party servers — your data stays on your device and syncs through your own iCloud. <a href="guides/to-do-list-app-no-account.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Is there a simpler alternative to the Eisenhower Matrix?</summary>
+        <div class="answer"><p>Quadrants classify; they don't sequence. After sorting tasks into four boxes you still have to decide what to do first. PrimeList replaces the matrix with one ranked list and one clear number one. <a href="guides/eisenhower-matrix-alternative.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How do I focus on one task at a time?</summary>
+        <div class="answer"><p>Make "what should I be doing right now?" a solved question. PrimeList keeps a single unmistakable number one at the top of your day — the Most Important Task method, built into the structure of the list itself. <a href="guides/one-task-at-a-time.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How do I stop overcommitting my daily to-do list?</summary>
+        <div class="answer"><p>Start the day with a contract instead of a wish list. Pick the categories you'll genuinely cater to today, let PrimeList build a focused day from them, and check your contract score in the evening. <a href="guides/stop-overcommitting-your-todo-list.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Why doesn't PrimeList have repeating tasks?</summary>
+        <div class="answer"><p>On purpose. Auto-generated tasks are commitments nobody actually made — they clutter lists and pollute your postponement stats with fake slips. Every PrimeList task exists because you typed it. <a href="guides/why-recurring-tasks-fail.html">Learn more →</a></p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Is my to-do list private? Where is my data stored?</summary>
+        <div class="answer"><p>Your tasks live on your device and sync through your personal iCloud. PrimeList has no servers, no analytics resale, and no account — the developer literally cannot see your data. <a href="guides/icloud-todo-list-private-sync.html">Learn more →</a></p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <div class="wrap">
+    <div class="inner">
+      <span class="eyebrow">Ready?</span>
+      <h2>Put your day in order — today.</h2>
+      <p>Free download. No account. Five minutes to your first honest number&nbsp;one.</p>
+      <div class="cta-row">
+        <a class="btn-store" href="https://apps.apple.com/in/app/primelist/id6787484927" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8.94-.19 1.84-.86 3.06-.77 1.46.12 2.53.68 3.24 1.72-2.99 1.8-2.51 5.75.36 6.94-.61 1.6-1.4 3.17-2.74 4.28ZM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25Z"/></svg>
+          Download PrimeList Free
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand">
+        <img src="assets/app-icon-180.png" alt="PrimeList icon" width="32" height="32">
+        PrimeList
+      </div>
+      <p class="foot-note">PrimeList (PriorityList) is a priority list and daily task planner app for iPhone and iPad by independent developer Rajesh Budhiraja. Your day, in order.</p>
+      <p class="foot-note">© 2026 Rajesh Budhiraja. All rights reserved.</p>
+    </div>
+    <div>
+      <h4>App</h4>
+      <ul>
+        <li><a href="https://apps.apple.com/in/app/primelist/id6787484927" rel="noopener">Download on the App Store</a></li>
+        <li><a href="#screenshots">Screenshots</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="https://www.freeprivacypolicy.com/live/c6b3b553-b590-4632-a2f3-1ae51cf6367a" rel="noopener">Privacy Policy</a></li>
+        <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms of Use</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Guides</h4>
+      <ul>
+        <li><a href="guides/how-to-prioritize-tasks.html">How to prioritize tasks</a></li>
+        <li><a href="guides/why-you-keep-postponing-tasks.html">Why you keep postponing tasks</a></li>
+        <li><a href="guides/plan-your-day-the-night-before.html">Plan your day the night before</a></li>
+        <li><a href="guides/time-blocking-on-iphone.html">Time blocking on iPhone</a></li>
+        <li><a href="guides/to-do-list-app-no-account.html">To-do list app, no account</a></li>
+        <li><a href="guides/eisenhower-matrix-alternative.html">Eisenhower Matrix alternative</a></li>
+        <li><a href="guides/one-task-at-a-time.html">One task at a time</a></li>
+        <li><a href="guides/stop-overcommitting-your-todo-list.html">Stop overcommitting</a></li>
+        <li><a href="guides/why-recurring-tasks-fail.html">Why recurring tasks fail</a></li>
+        <li><a href="guides/icloud-todo-list-private-sync.html">Private iCloud sync</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
